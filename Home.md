@@ -2,7 +2,9 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 
 ## Aulas
 
-### 28/08 - [[A02 Equipes e etapas de desenvolvimento]]
+### 02/09 - [[A03 Conhecendo a Unity]]
+
+##### 28/08 - [[A02 Equipes e etapas de desenvolvimento]]
 
 ##### 26/08 - [[A01 Panorama da indústria]]
 
