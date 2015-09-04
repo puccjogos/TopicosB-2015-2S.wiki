@@ -8,4 +8,4 @@
 
 ## Referências
 
-- <http://gameprogrammingpatterns.com/>, capítulos *Game Loop* e *Update*.
+- <http://gameprogrammingpatterns.com/>, capítulos *[Game Loop](http://gameprogrammingpatterns.com/game-loop.html)* e *[Update](http://gameprogrammingpatterns.com/update-method.html)*.
