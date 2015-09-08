@@ -2,7 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 
 ## Aulas
 
-### [[A05 Componentes e comunicação entre GOs]]
+### 09/09 - [[A05 Componentes e comunicação entre GOs]]
 
 ##### 04/09 - [[A04 Padrões: game loop e update]]
 ##### 02/09 - [[A03 Conhecendo a Unity]]
