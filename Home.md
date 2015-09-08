@@ -2,6 +2,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 
 ## Aulas
 
+##### 11/09 - [[A06 Criando um jogo arcade]]
+
 ### 09/09 - [[A05 Componentes e comunicação entre eles]]
 
 ##### 04/09 - [[A04 Padrões: game loop e update]]
