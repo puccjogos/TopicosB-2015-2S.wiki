@@ -2,10 +2,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 
 ## Aulas
 
-##### 11/09 - [[A06 Criando um jogo arcade]]
-
-### 09/09 - [[A05 Componentes e comunicação entre eles]]
-
+### 11/09 e 23/09 - [[A06 Criando um jogo arcade]]
+##### 09/09 - [[A05 Componentes e comunicação entre eles]]
 ##### 04/09 - [[A04 Padrões: game loop e update]]
 ##### 02/09 - [[A03 Conhecendo a Unity]]
 ##### 28/08 - [[A02 Equipes e etapas de desenvolvimento]]
