@@ -39,3 +39,7 @@ Para cada objeto do jogo, listar ações que realiza ou pode realizar, assim com
 #### Criar fluxogramas
 
 Preparar fluxogramas para os principais comportamentos de cada objeto. Pode ser mais de um fluxograma se necessário, o objetivo é descrever nesses fluxogramas o passo-a-passo para cada ação e comportamento do objeto.
+
+## Análise: Gravitar
+
+![Análise Gravitar](https://raw.githubusercontent.com/puccjogos/TopicosB-2015-2S/master/IMGS/AnaliseGravitar.jpg)
