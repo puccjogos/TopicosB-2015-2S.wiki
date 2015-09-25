@@ -1,9 +1,9 @@
 Prazo: 02/10
-Formato: arquivo .zip com o projeto da Unity, com uma cena por atividade (*Cena01.unity, Cena01.unity*).
+Formato: enviar por email (<enricllagostera@gmail.com>) um arquivo .zip com o projeto da Unity, com uma cena por atividade (*Cena01.unity, Cena01.unity*).
 
 Utilizando os conceitos e técnicas da aula [[A07 Input]], crie uma cena implementando cada uma das situações abaixo. Deve ser feita em 2D, usando o gráfico linkado abaixo.
 
-![](http://i.imgur.com/cjOiKbb.png)
+![](http://i.imgur.com/Sf9RPiP.png)
 
 1. Uma cena com dois jogadores que se movem independentemente via teclado ou gamepad. O movimento deve ser da seguinte maneira: o jogador vira-se para onde os inputs apontam e anda naquela direção.
 
