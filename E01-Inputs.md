@@ -1,5 +1,5 @@
 Prazo: 02/10
-Formato: enviar por email (<enricllagostera@gmail.com>) um arquivo .zip com o projeto da Unity, com uma cena por atividade (*Cena01.unity, Cena01.unity*).
+Formato: enviar por email (<enricllagostera@gmail.com>) um arquivo .zip com a pasta de projeto da Unity, com uma cena por atividade (*Cena01.unity, Cena02.unity*).
 
 Utilizando os conceitos e técnicas da aula [[A07 Input]], crie uma cena implementando cada uma das situações abaixo. Deve ser feita em 2D, usando o gráfico linkado abaixo.
 
