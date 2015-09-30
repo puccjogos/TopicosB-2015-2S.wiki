@@ -14,5 +14,5 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 
 ## Exercícios
 
-### [[E01 Inputs]]
+### 02/10 - [[E01 Inputs]]
 
