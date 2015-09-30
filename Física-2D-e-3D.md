@@ -4,7 +4,7 @@ O principal tipo de física usado em jogos é a física de **corpos rígidos**, 
 
 Para representar objetos físicos na Unity, utilizamos alguns componentes específicos. Abaixo está uma lista dos principais.
 
-#### [RigidBody](http://docs.unity3d.com/Manual/class-Rigidbody.html) e [RigidBody2D](http://docs.unity3d.com/Manual/class-Rigidbody2D.html)
+#### [Rigidbody](http://docs.unity3d.com/Manual/class-Rigidbody.html) e [Rigidbody2D](http://docs.unity3d.com/Manual/class-Rigidbody2D.html)
 
 Componentes que marcam um objeto como parte da simulação física. Guarda propriedades como massa, velocidade e arrasto, e permite o controle de como esse objeto se movimenta e gira em resposta a forças. O componente também guarda métodos para a aplicação de forças sobre o objeto.
 
