@@ -1,4 +1,4 @@
-Prazo: 02/10.
+Prazo: 09/10.
 
 Formato: enviar por email (<enricllagostera@gmail.com>) um arquivo .zip com a pasta de projeto da Unity, com uma cena por atividade (ex. *Cena01.unity*).
 
