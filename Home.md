@@ -2,7 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 
 ## Aulas
 
-### 30/09 - [[Física 2D e 3D]]
+### 30/09 - [[A08 Física 2D e 3D]]
 
 ##### 25/09 - [[A07 Input]]
 ##### 11/09 e 23/09 - [[A06 Criando um jogo arcade]]
