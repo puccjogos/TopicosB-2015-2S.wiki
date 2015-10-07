@@ -15,5 +15,6 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 
 ## Exercícios
 
-### 02/10 - [[E01 Inputs]]
+### 09/10 - [[E02 Física]]
+##### 02/10 - [[E01 Inputs]]
 
