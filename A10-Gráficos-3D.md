@@ -43,6 +43,8 @@ O que é [lightmapping](http://pt.wikipedia.org/wiki/Lightmap)? é uma tecnologi
 
 Shader é o nome dado ao programa que roda na placa gráfica e que determina como as informações de luz, volume e material dos objetos serão desenhadas na tela.
 
+![Exemplo de normal mapping.](https://upload.wikimedia.org/wikipedia/commons/3/36/Normal_map_example.png)
+
 ![Exemplos de efeitos de shader](http://www.nvidia.com/docs/IO/91797/model_comparision.jpg)
 
 [Artigo sobre Tessellation na Unity 5.](http://docs.unity3d.com/Manual/SL-SurfaceShaderTessellation.html)
