@@ -41,4 +41,6 @@ O que é [lightmapping](http://pt.wikipedia.org/wiki/Lightmap)? é uma tecnologi
 
 ### Shaders
 
-Em breve.
+Shader é o nome dado ao programa que roda na placa gráfica e que determina como as informações de luz, volume e material dos objetos serão desenhadas na tela.
+
+![Exemplos de efeitos de shader](http://www.nvidia.com/docs/IO/91797/model_comparision.jpg)
