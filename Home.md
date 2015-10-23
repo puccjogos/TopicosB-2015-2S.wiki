@@ -2,7 +2,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 
 ## Aulas
 
-### 21/10 e 23/10 - A13 GUI
+### 23/10 - Oficina: [[Projeto final]]
+##### 21/10 e 23/10 - A13 GUI
 ##### 16/10 - [[A12 Programação de som]]
 ##### 14/10 - [[A11 Padrões: observadores]]
 ##### 09/10 - [[A10 Gráficos 3D]]
