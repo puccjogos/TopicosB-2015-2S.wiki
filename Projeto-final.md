@@ -6,4 +6,4 @@ Equipes devem ser **duplas** (no máximo, um trio excepcionalmente). O foco prin
 
 Deve ser criado um GDD (documento de game design) explicando a ideia básica do jogo. Aqui estão dois formatos que vou aceitar: [Simple GDD](http://pixelatto.com/simple-gdd/) e o [Short GDD](http://www.sbgames.org/sbgames2013/proceedings/artedesign/15-dt-paper_SGDD.pdf).
 
-Para quem quiser inspiração e referências diferentes, dêem uma olhada nessa [listinha](http://www.pixelprospector.com/the-big-list-of-game-design/).
+Para quem quiser inspiração e referências diferentes, dêem uma olhada nessa [listinha](http://www.pixelprospector.com/the-big-list-of-game-design/). Aqui também tem [outro artigo muito bom](http://www.gamasutra.com/view/news/26577/Opinion_Indie_Game_Design_Dos_and_Donts_A_Manifesto.php) que pode ajudar bastante com restrições e ideias por onde começar.
