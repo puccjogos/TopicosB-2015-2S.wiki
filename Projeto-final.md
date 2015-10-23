@@ -1,4 +1,4 @@
-**Prazo: 04/12.**
+**Prazo: 04/12**
 
 A entrega deverá ser feita por email, com um arquivo .zip incluindo toda a documentação, código e links relevantes (no caso da publicação online ou uso de servidores), assim como o nome dos integrantes do grupo.
 
