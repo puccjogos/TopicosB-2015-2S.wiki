@@ -2,7 +2,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 
 ## Aulas
 
-### 28/10 - A14 Câmeras: [vídeo](http://www.gdcvault.com/play/1022243/Scroll-Back-The-Theory-and) e [artigo](http://gamasutra.com/blogs/ItayKeren/20150511/243083/Scroll_Back_The_Theory_and_Practice_of_Cameras_in_SideScrollers.php)
+### 04/11 - [A15 Padrões de projeto: singleton](http://gameprogrammingpatterns.com/singleton.html)
+##### 28/10 - A14 Câmeras: [vídeo](http://www.gdcvault.com/play/1022243/Scroll-Back-The-Theory-and) e [artigo](http://gamasutra.com/blogs/ItayKeren/20150511/243083/Scroll_Back_The_Theory_and_Practice_of_Cameras_in_SideScrollers.php)
 ##### 23/10 - Oficina: [[Projeto final]]
 ##### 21/10 e 23/10 - A13 GUI
 ##### 16/10 - [[A12 Programação de som]]
