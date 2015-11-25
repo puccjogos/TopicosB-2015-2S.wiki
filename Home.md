@@ -1,5 +1,11 @@
 Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tópicos Especiais B*.
 
+## Datas importantes
+
+#### Prova: 04/12
+#### Recuperação: 09/12
+#### Entrega de projetos: 11/12
+
 ## Aulas
 
 ### 04/11 - [A15 Padrões de projeto: singleton](http://gameprogrammingpatterns.com/singleton.html)
