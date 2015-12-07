@@ -3,7 +3,16 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tó
 ## Datas importantes
 
 #### Prova: 04/12
-#### Recuperação: 09/12
+#### Recuperação: 11/12 (adiada)
+
+Alunos que vão precisar fazer a prova de recuperação:
+
+- Bruno
+- Diego
+- Giancarlo
+- Julia
+- Vitor
+
 #### Entrega de projetos: 11/12
 
 ## Aulas
