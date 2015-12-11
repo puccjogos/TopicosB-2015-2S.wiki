@@ -1,17 +1,18 @@
 Aqui você encontra os conteúdos teóricos e referências da disciplina de *Tópicos Especiais B*.
 
-## Datas importantes
+## Avaliação
 
 #### Prova: 04/12
 #### Recuperação: 11/12 (adiada)
 
-Alunos que vão precisar fazer a prova de recuperação:
+#### Sobre a resenha de aprendizado (por email, até 14/12)
 
-- Bruno
-- Diego
-- Giancarlo
-- Julia
-- Vitor
+Enviar até **14/12**. É um texto curto, individual, com 1 página de duração. A resenha crítica de aprendizado deve articular conceitos e métodos discutidos nas aulas e a sua experiências prática com o conteúdo em questão. Exemplos de assuntos a serem discutidos:
+
+- O que mais lhe interessou?
+- Que ferramentas práticas e conceitos teóricos lhe pareceram mais relevantes? Quais menos?
+- Que aspectos dos conteúdos trabalhados se encaixou melhor ou pior em sua forma de trabalho?
+- O que faria diferente se fosse fazer a disciplina novamente?
 
 #### Entrega de projetos: 11/12
 
